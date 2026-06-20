@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Jokenpô Dev</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Jokenpô Dev</h1>
+        <p>Escolha sua jogada:</p>
+        <div class="buttons">
+            <button id="pedra" data-choice="pedra">✊</button>
+            <button id="papel" data-choice="papel">✋</button>
+            <button id="tesoura" data-choice="tesoura">✌️</button>
+        </div>
+        <div id="resultado"></div>
+        <div class="scores">
+            <p class="your-score">Sua Pontuação: <span id="your-score-span">0</span></p>
+            <p class="machine-score">Pontuação da Alexia: <span id="machine-score-span">0</span></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
